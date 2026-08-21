@@ -1,3 +1,5 @@
+https://github.com/cuakspace/M7_L6_Peliculas_Actores-main
+
 # Peliculas y actores
 
 Aplicacion web con Node.js, Express, Sequelize y PostgreSQL para gestionar la relacion muchos a muchos entre peliculas y actores.
