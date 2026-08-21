@@ -1,0 +1,30 @@
+{
+  "name": "peliculas-actores",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.23.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.8"
+  },
+  "description": "Película: id, titulo, año\r Actor: id, nombre, fecha_nacimiento\r Relación N–N: PeliculasActores (tabla intermedia)\r API Backend (Express + Sequelize)\r GET /peliculas → lista todas las películas con sus actores.\r POST /peliculas → crea una película (opcional: asignar actores por ids).\r GET /actores → lista todos los actores con sus películas.\r POST /actores → crea un actor.\r POST /asignar-actor → asigna un actor a una película usando transacción (la creación del vínculo y cualquier operación relacionada deben confirmarse juntas).",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jesuspereiratona/peliculas-actores.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jesuspereiratona/peliculas-actores/issues"
+  },
+  "homepage": "https://github.com/Jesuspereiratona/peliculas-actores#readme"
+}
